@@ -1,0 +1,8 @@
+{
+  "name": "Remix ScholarSaathi — Indian Scholarship Finder \u0026 SOP Helper",
+  "description": "Match eligible Indian scholarships from verified rules, get a document checklist, and draft a personal statement of purpose without sign-up.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
